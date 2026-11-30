@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T23:44+00:00",
+ "updated": "2026-11-30T18:07+00:00",
  "source": "kupi.cz — акции из летаков чешских сетей",
  "failed": [],
  "items": {
@@ -30,6 +30,19 @@
      "validFrom": null,
      "validTo": null,
      "validText": "zítra končí",
+     "future": false
+    },
+    {
+     "shop": "Košík.cz",
+     "product": "Kuřecí prsní řízky Fine Life",
+     "price": 99.9,
+     "pack": "0.5 kg",
+     "perUnit": "199,80 Kč / 1 kg",
+     "discountPct": 20,
+     "club": false,
+     "validFrom": null,
+     "validTo": null,
+     "validText": "aktuální",
      "future": false
     },
     {
@@ -109,6 +122,19 @@
      "validTo": null,
      "validText": "zítra končí",
      "future": false
+    },
+    {
+     "shop": "Albert",
+     "product": "Kuřecí prsní řízky bio Nature's Promise",
+     "price": 149.9,
+     "pack": "0.3 kg",
+     "perUnit": "499,67 Kč / 1 kg",
+     "discountPct": 20,
+     "club": false,
+     "validFrom": "2026-12-02",
+     "validTo": "2026-12-24",
+     "validText": "st 2. 12. – čt 24. 12.",
+     "future": true
     }
    ]
   },
@@ -287,6 +313,19 @@
      "validFrom": null,
      "validTo": null,
      "validText": "zítra končí",
+     "future": false
+    },
+    {
+     "shop": "Košík.cz",
+     "product": "Mleté maso kuřecí štěpánovské Rabbit",
+     "price": 79.9,
+     "pack": "0.5 kg",
+     "perUnit": "159,80 Kč / 1 kg",
+     "discountPct": 15,
+     "club": false,
+     "validFrom": null,
+     "validTo": null,
+     "validText": "aktuální",
      "future": false
     },
     {
@@ -490,6 +529,19 @@
      "future": true
     },
     {
+     "shop": "Albert",
+     "product": "Vepřová krkovice bez kosti",
+     "price": 74.9,
+     "pack": "1 kg",
+     "perUnit": "74,90 Kč / 1 kg",
+     "discountPct": 62,
+     "club": false,
+     "validFrom": "2026-12-02",
+     "validTo": "2026-12-08",
+     "validText": "st 2. 12. – út 8. 12.",
+     "future": true
+    },
+    {
      "shop": "Lidl",
      "product": "Vepřová krkovice bez kosti",
      "price": 159.9,
@@ -500,6 +552,19 @@
      "validFrom": "2026-12-03",
      "validTo": "2026-12-06",
      "validText": "čt 3. 12. – ne 6. 12.",
+     "future": true
+    },
+    {
+     "shop": "Albert",
+     "product": "Královská vepřová krkovice bez kosti Premium Albert",
+     "price": 189.0,
+     "pack": "1 kg",
+     "perUnit": "189,00 Kč / 1 kg",
+     "discountPct": 24,
+     "club": false,
+     "validFrom": "2026-12-02",
+     "validTo": "2026-12-24",
+     "validText": "st 2. 12. – čt 24. 12.",
      "future": true
     }
    ]
@@ -609,19 +674,6 @@
      "future": false
     },
     {
-     "shop": "COOP",
-     "product": "Párky kuřecí Koktejlky Vodňanské kuře",
-     "price": 8.9,
-     "pack": "100 g",
-     "perUnit": "8,90 Kč / 100 g",
-     "discountPct": null,
-     "club": false,
-     "validFrom": null,
-     "validTo": "2026-12-08",
-     "validText": "do úterý 8. 12.",
-     "future": false
-    },
-    {
      "shop": "ESO MARKET",
      "product": "Párky Kostelecké uzeniny",
      "price": 10.9,
@@ -637,19 +689,6 @@
     {
      "shop": "ESO MARKET",
      "product": "Párky javořické Kostelecké uzeniny",
-     "price": 11.9,
-     "pack": "100 g",
-     "perUnit": "11,90 Kč / 100 g",
-     "discountPct": null,
-     "club": false,
-     "validFrom": null,
-     "validTo": "2026-12-06",
-     "validText": "do neděle 6. 12.",
-     "future": false
-    },
-    {
-     "shop": "ESO MARKET",
-     "product": "Párky kuřecí Koktejlky Vodňanské kuře",
      "price": 11.9,
      "pack": "100 g",
      "perUnit": "11,90 Kč / 100 g",
@@ -687,19 +726,6 @@
      "future": false
     },
     {
-     "shop": "CBA",
-     "product": "Párky královské Krásno",
-     "price": 15.9,
-     "pack": "100 g",
-     "perUnit": "15,90 Kč / 100 g",
-     "discountPct": null,
-     "club": false,
-     "validFrom": null,
-     "validTo": "2026-12-06",
-     "validText": "do neděle 6. 12.",
-     "future": false
-    },
-    {
      "shop": "Globus",
      "product": "Párky vídeňské Globus",
      "price": 16.9,
@@ -726,19 +752,6 @@
      "future": false
     },
     {
-     "shop": "ESO MARKET",
-     "product": "Párky královské Krásno",
-     "price": 19.9,
-     "pack": "100 g",
-     "perUnit": "19,90 Kč / 100 g",
-     "discountPct": null,
-     "club": false,
-     "validFrom": null,
-     "validTo": "2026-12-06",
-     "validText": "do neděle 6. 12.",
-     "future": false
-    },
-    {
      "shop": "Penny",
      "product": "Párky kuřecí Vodňanské kuře",
      "price": 21.9,
@@ -749,6 +762,58 @@
      "validFrom": null,
      "validTo": null,
      "validText": "zítra končí",
+     "future": false
+    },
+    {
+     "shop": "Penny",
+     "product": "Párky kuřecí se sýrem Vodňanské kuře",
+     "price": 29.9,
+     "pack": "300 g",
+     "perUnit": "9,97 Kč / 100 g",
+     "discountPct": null,
+     "club": false,
+     "validFrom": null,
+     "validTo": null,
+     "validText": "zítra končí",
+     "future": false
+    },
+    {
+     "shop": "Kaufland",
+     "product": "Párky Berlinki Morliny",
+     "price": 34.9,
+     "pack": "250 g",
+     "perUnit": "13,96 Kč / 100 g",
+     "discountPct": null,
+     "club": false,
+     "validFrom": null,
+     "validTo": null,
+     "validText": "zítra končí",
+     "future": false
+    },
+    {
+     "shop": "Košík.cz",
+     "product": "Párky vídeňské Fine Life",
+     "price": 36.9,
+     "pack": "200 g",
+     "perUnit": "18,45 Kč / 100 g",
+     "discountPct": 24,
+     "club": false,
+     "validFrom": null,
+     "validTo": null,
+     "validText": "aktuální",
+     "future": false
+    },
+    {
+     "shop": "BILLA",
+     "product": "Párky kuřecí striptýzky Vodňanské kuře",
+     "price": 39.9,
+     "pack": "340 g",
+     "perUnit": "11,74 Kč / 100 g",
+     "discountPct": 11,
+     "club": false,
+     "validFrom": null,
+     "validTo": "2026-12-15",
+     "validText": "do úterý 15. 12.",
      "future": false
     }
    ]
@@ -900,16 +965,16 @@
      "future": false
     },
     {
-     "shop": "Košík.cz",
-     "product": "Šunka od kosti nejvyšší jakosti Fine Life",
-     "price": 24.9,
+     "shop": "Tesco",
+     "product": "Šunka Zvonařka nejvyšší jakosti LE&CO",
+     "price": 25.9,
      "pack": "100 g",
-     "perUnit": "24,90 Kč / 100 g",
-     "discountPct": 21,
+     "perUnit": "25,90 Kč / 100 g",
+     "discountPct": 35,
      "club": false,
      "validFrom": null,
      "validTo": null,
-     "validText": "aktuální",
+     "validText": "zítra končí",
      "future": false
     }
    ]
@@ -970,6 +1035,19 @@
      "future": false
     },
     {
+     "shop": "Košík.cz",
+     "product": "Losos obecný filety",
+     "price": 101.41,
+     "pack": "1 ks",
+     "perUnit": "101,41 Kč / 1 ks",
+     "discountPct": 12,
+     "club": false,
+     "validFrom": null,
+     "validTo": null,
+     "validText": "aktuální",
+     "future": false
+    },
+    {
      "shop": "Makro",
      "product": "Losos obecný filety",
      "price": 110.88,
@@ -980,19 +1058,6 @@
      "validFrom": null,
      "validTo": null,
      "validText": "zítra končí",
-     "future": false
-    },
-    {
-     "shop": "Košík.cz",
-     "product": "Losos obecný filety",
-     "price": 111.07,
-     "pack": "1 ks",
-     "perUnit": "111,07 Kč / 1 ks",
-     "discountPct": 12,
-     "club": false,
-     "validFrom": null,
-     "validTo": null,
-     "validText": "aktuální",
      "future": false
     },
     {
@@ -1388,6 +1453,19 @@
      "future": true
     },
     {
+     "shop": "Albert",
+     "product": "Vejce z podestýlky L Albert",
+     "price": 34.9,
+     "pack": "10 ks",
+     "perUnit": "3,49 Kč / 1 ks",
+     "discountPct": 46,
+     "club": false,
+     "validFrom": "2026-12-02",
+     "validTo": "2026-12-08",
+     "validText": "st 2. 12. – út 8. 12.",
+     "future": true
+    },
+    {
      "shop": "Lidl",
      "product": "Vejce z podestýlky M",
      "price": 74.9,
@@ -1510,19 +1588,6 @@
      "future": false
     },
     {
-     "shop": "Albert",
-     "product": "Mléko trvanlivé Česká chuť - 1,5% polotučné",
-     "price": 11.9,
-     "pack": "1 l",
-     "perUnit": "11,90 Kč / 1 l",
-     "discountPct": 45,
-     "club": false,
-     "validFrom": null,
-     "validTo": null,
-     "validText": "zítra končí",
-     "future": false
-    },
-    {
      "shop": "COOP Jednota Mikulov",
      "product": "Mléko trvanlivé Mlékárna Kunín - 1,5% polotučné",
      "price": 14.9,
@@ -1555,6 +1620,19 @@
      "pack": "1 l",
      "perUnit": "17,90 Kč / 1 l",
      "discountPct": 18,
+     "club": false,
+     "validFrom": null,
+     "validTo": null,
+     "validText": "zítra končí",
+     "future": false
+    },
+    {
+     "shop": "Hruška",
+     "product": "Mléko trvanlivé Mlékárna Kunín - 1,5% polotučné",
+     "price": 19.9,
+     "pack": "1 l",
+     "perUnit": "19,90 Kč / 1 l",
+     "discountPct": null,
      "club": false,
      "validFrom": null,
      "validTo": null,
@@ -2291,6 +2369,32 @@
      "validTo": "2026-12-06",
      "validText": "čt 3. 12. – ne 6. 12.",
      "future": true
+    },
+    {
+     "shop": "Albert",
+     "product": "Balkánský sýr Madeta",
+     "price": 29.9,
+     "pack": "115 g",
+     "perUnit": "26,00 Kč / 100 g",
+     "discountPct": 16,
+     "club": false,
+     "validFrom": "2026-12-02",
+     "validTo": "2026-12-08",
+     "validText": "st 2. 12. – út 8. 12.",
+     "future": true
+    },
+    {
+     "shop": "Albert",
+     "product": "Balkánský sýr",
+     "price": 44.9,
+     "pack": "180 g",
+     "perUnit": "24,94 Kč / 100 g",
+     "discountPct": 16,
+     "club": false,
+     "validFrom": "2026-12-02",
+     "validTo": "2026-12-08",
+     "validText": "st 2. 12. – út 8. 12.",
+     "future": true
     }
    ]
   },
@@ -2441,12 +2545,12 @@
      "future": false
     },
     {
-     "shop": "Penny",
-     "product": "Sýr Mozzarella třešinky Milkeria",
+     "shop": "Albert",
+     "product": "Sýr Mozzarella třešinky Albert",
      "price": 25.9,
-     "pack": "285 g",
-     "perUnit": "9,09 Kč / 100 g",
-     "discountPct": 21,
+     "pack": "120 g",
+     "perUnit": "21,58 Kč / 100 g",
+     "discountPct": 18,
      "club": false,
      "validFrom": null,
      "validTo": null,
@@ -2524,12 +2628,12 @@
      "future": false
     },
     {
-     "shop": "Kaufland",
-     "product": "Tvaroh tučný Olomoucký Olma",
+     "shop": "Albert",
+     "product": "Tvaroh odtučněný bio Nature's Promise",
      "price": 19.9,
      "pack": "250 g",
      "perUnit": "7,96 Kč / 100 g",
-     "discountPct": null,
+     "discountPct": 26,
      "club": false,
      "validFrom": null,
      "validTo": null,
@@ -2537,12 +2641,12 @@
      "future": false
     },
     {
-     "shop": "Albert",
-     "product": "Tvaroh odtučněný bio Nature's Promise",
+     "shop": "Kaufland",
+     "product": "Tvaroh tučný Olomoucký Olma",
      "price": 19.9,
      "pack": "250 g",
      "perUnit": "7,96 Kč / 100 g",
-     "discountPct": 26,
+     "discountPct": null,
      "club": false,
      "validFrom": null,
      "validTo": null,
@@ -2602,16 +2706,16 @@
      "future": false
     },
     {
-     "shop": "ESO MARKET",
-     "product": "Tvaroh Jihočeský Madeta",
-     "price": 26.9,
+     "shop": "Albert",
+     "product": "Tvaroh polotučný bez laktózy Free From Nature's Promise",
+     "price": 25.9,
      "pack": "250 g",
-     "perUnit": "10,76 Kč / 100 g",
-     "discountPct": null,
+     "perUnit": "10,36 Kč / 100 g",
+     "discountPct": 21,
      "club": false,
      "validFrom": null,
-     "validTo": "2026-12-06",
-     "validText": "do neděle 6. 12.",
+     "validTo": null,
+     "validText": "zítra končí",
      "future": false
     }
    ]
@@ -2724,19 +2828,6 @@
      "future": false
     },
     {
-     "shop": "Kaufland",
-     "product": "Bílý jogurt nízkotučný 0% tuku Hollandia",
-     "price": 11.9,
-     "pack": "380 g",
-     "perUnit": "3,13 Kč / 100 g",
-     "discountPct": null,
-     "club": true,
-     "validFrom": null,
-     "validTo": null,
-     "validText": "zítra končí",
-     "future": false
-    },
-    {
      "shop": "Albert",
      "product": "Bílý jogurt selský Hollandia",
      "price": 12.9,
@@ -2764,6 +2855,19 @@
     },
     {
      "shop": "Albert",
+     "product": "Bílý jogurt řecký 0% Milko",
+     "price": 14.9,
+     "pack": "140 g",
+     "perUnit": "10,64 Kč / 100 g",
+     "discountPct": 34,
+     "club": false,
+     "validFrom": null,
+     "validTo": null,
+     "validText": "zítra končí",
+     "future": false
+    },
+    {
+     "shop": "Globus",
      "product": "Bílý jogurt řecký 0% Milko",
      "price": 14.9,
      "pack": "140 g",
@@ -2872,19 +2976,6 @@
      "future": false
     },
     {
-     "shop": "Košík.cz",
-     "product": "Chléb Slovanský brambůrek Odkolek",
-     "price": 29.9,
-     "pack": "400 g",
-     "perUnit": "7,47 Kč / 100 g",
-     "discountPct": 28,
-     "club": false,
-     "validFrom": null,
-     "validTo": null,
-     "validText": "zítra končí",
-     "future": false
-    },
-    {
      "shop": "Penny",
      "product": "Chléb podmáslový Odkolek",
      "price": 29.9,
@@ -2898,13 +2989,13 @@
      "future": false
     },
     {
-     "shop": "Tesco",
-     "product": "Chléb arménský Lavaš Arax",
+     "shop": "Košík.cz",
+     "product": "Chléb Slovanský brambůrek Odkolek",
      "price": 29.9,
-     "pack": "240 g",
-     "perUnit": "12,46 Kč / 100 g",
-     "discountPct": 25,
-     "club": true,
+     "pack": "400 g",
+     "perUnit": "7,47 Kč / 100 g",
+     "discountPct": 28,
+     "club": false,
      "validFrom": null,
      "validTo": null,
      "validText": "zítra končí",
@@ -2930,6 +3021,19 @@
      "pack": "500 g",
      "perUnit": "6,58 Kč / 100 g",
      "discountPct": 17,
+     "club": false,
+     "validFrom": null,
+     "validTo": null,
+     "validText": "zítra končí",
+     "future": false
+    },
+    {
+     "shop": "FLOP",
+     "product": "Chléb podmáslový Odkolek",
+     "price": 32.9,
+     "pack": "500 g",
+     "perUnit": "6,58 Kč / 100 g",
+     "discountPct": null,
      "club": false,
      "validFrom": null,
      "validTo": null,
@@ -2979,6 +3083,32 @@
      "validTo": "2026-12-15",
      "validText": "do úterý 15. 12.",
      "future": false
+    },
+    {
+     "shop": "TAMDA FOODS",
+     "product": "Tortilla Santa Maria",
+     "price": 47.9,
+     "pack": "320 g",
+     "perUnit": "14,97 Kč / 100 g",
+     "discountPct": null,
+     "club": true,
+     "validFrom": "2026-12-02",
+     "validTo": "2026-12-08",
+     "validText": "st 2. 12. – út 8. 12.",
+     "future": true
+    },
+    {
+     "shop": "Albert",
+     "product": "Tortilla Original wrap Santa Maria",
+     "price": 59.9,
+     "pack": "371 g",
+     "perUnit": "16,15 Kč / 100 g",
+     "discountPct": 40,
+     "club": false,
+     "validFrom": "2026-12-02",
+     "validTo": "2026-12-08",
+     "validText": "st 2. 12. – út 8. 12.",
+     "future": true
     }
    ]
   },
@@ -3036,6 +3166,19 @@
      "validTo": null,
      "validText": "zítra končí",
      "future": false
+    },
+    {
+     "shop": "TAMDA FOODS",
+     "product": "Ovesné vločky Bonavita",
+     "price": 12.5,
+     "pack": "500 g",
+     "perUnit": "2,50 Kč / 100 g",
+     "discountPct": null,
+     "club": true,
+     "validFrom": "2026-12-02",
+     "validTo": "2026-12-08",
+     "validText": "st 2. 12. – út 8. 12.",
+     "future": true
     }
    ]
   },
@@ -3130,7 +3273,7 @@
      "club": false,
      "validFrom": null,
      "validTo": null,
-     "validText": "zítra končí",
+     "validText": "aktuální",
      "future": false
     },
     {
@@ -3228,6 +3371,19 @@
      "validTo": null,
      "validText": "zítra končí",
      "future": false
+    },
+    {
+     "shop": "Albert",
+     "product": "Pohanka bio Nature's Promise",
+     "price": 46.9,
+     "pack": "500 g",
+     "perUnit": "9,38 Kč / 100 g",
+     "discountPct": 21,
+     "club": false,
+     "validFrom": "2026-12-02",
+     "validTo": "2026-12-08",
+     "validText": "st 2. 12. – út 8. 12.",
+     "future": true
     }
    ]
   },
@@ -3418,8 +3574,21 @@
      "club": false,
      "validFrom": null,
      "validTo": null,
-     "validText": "zítra končí",
+     "validText": "aktuální",
      "future": false
+    },
+    {
+     "shop": "TAMDA FOODS",
+     "product": "Mouka pšeničná Český mlynář",
+     "price": 11.9,
+     "pack": "1 kg",
+     "perUnit": "11,90 Kč / 1 kg",
+     "discountPct": null,
+     "club": true,
+     "validFrom": "2026-12-02",
+     "validTo": "2026-12-08",
+     "validText": "st 2. 12. – út 8. 12.",
+     "future": true
     }
    ]
   },
@@ -3563,6 +3732,19 @@
      "pack": "500 g",
      "perUnit": "4,98 Kč / 100 g",
      "discountPct": 26,
+     "club": false,
+     "validFrom": "2026-12-02",
+     "validTo": "2026-12-08",
+     "validText": "st 2. 12. – út 8. 12.",
+     "future": true
+    },
+    {
+     "shop": "Albert",
+     "product": "Čočka Lagris",
+     "price": 29.9,
+     "pack": "500 g",
+     "perUnit": "5,98 Kč / 100 g",
+     "discountPct": 25,
      "club": false,
      "validFrom": "2026-12-02",
      "validTo": "2026-12-08",
@@ -3791,6 +3973,19 @@
      "validTo": null,
      "validText": "zítra končí",
      "future": false
+    },
+    {
+     "shop": "Albert",
+     "product": "Rajčata loupaná Giana",
+     "price": 17.9,
+     "pack": "500 g",
+     "perUnit": "3,58 Kč / 100 g",
+     "discountPct": 55,
+     "club": false,
+     "validFrom": "2026-12-02",
+     "validTo": "2026-12-08",
+     "validText": "st 2. 12. – út 8. 12.",
+     "future": true
     }
    ]
   },
@@ -4222,6 +4417,19 @@
      "validTo": null,
      "validText": "zítra končí",
      "future": false
+    },
+    {
+     "shop": "Albert",
+     "product": "Slunečnicový olej Majola",
+     "price": 29.9,
+     "pack": "1 l",
+     "perUnit": "29,90 Kč / 1 l",
+     "discountPct": 54,
+     "club": false,
+     "validFrom": "2026-12-02",
+     "validTo": "2026-12-08",
+     "validText": "st 2. 12. – út 8. 12.",
+     "future": true
     }
    ]
   },
@@ -4839,6 +5047,19 @@
      "future": false
     },
     {
+     "shop": "Rynek",
+     "product": "Brambory gratinované Beskyd Fryčovice",
+     "price": 76.0,
+     "pack": "1000 g",
+     "perUnit": "7,60 Kč / 100 g",
+     "discountPct": 24,
+     "club": false,
+     "validFrom": null,
+     "validTo": "2026-12-06",
+     "validText": "do neděle 6. 12.",
+     "future": false
+    },
+    {
      "shop": "Penny",
      "product": "Brambory konzumní pozdní",
      "price": 99.9,
@@ -5010,6 +5231,19 @@
      "validFrom": "2026-12-07",
      "validTo": "2026-12-08",
      "validText": "po 7. 12. – út 8. 12.",
+     "future": true
+    },
+    {
+     "shop": "TAMDA FOODS",
+     "product": "Vývar Cibule Bistro",
+     "price": 81.9,
+     "pack": "1 l",
+     "perUnit": "81,90 Kč / 1 l",
+     "discountPct": null,
+     "club": true,
+     "validFrom": "2026-12-02",
+     "validTo": "2026-12-08",
+     "validText": "st 2. 12. – út 8. 12.",
      "future": true
     }
    ]
@@ -5462,6 +5696,19 @@
      "future": false
     },
     {
+     "shop": "Albert",
+     "product": "Okurka salátová - hadovka",
+     "price": 13.9,
+     "pack": "1 ks",
+     "perUnit": "13,90 Kč / 1 ks",
+     "discountPct": 44,
+     "club": false,
+     "validFrom": "2026-12-02",
+     "validTo": "2026-12-08",
+     "validText": "st 2. 12. – út 8. 12.",
+     "future": true
+    },
+    {
      "shop": "Penny",
      "product": "Okurka salátová - hadovka",
      "price": 14.9,
@@ -5610,6 +5857,19 @@
      "future": false
     },
     {
+     "shop": "Albert",
+     "product": "Paprika červená Albert",
+     "price": 29.9,
+     "pack": "2 ks",
+     "perUnit": "14,95 Kč / 1 ks",
+     "discountPct": 33,
+     "club": false,
+     "validFrom": "2026-12-02",
+     "validTo": "2026-12-08",
+     "validText": "st 2. 12. – út 8. 12.",
+     "future": true
+    },
+    {
      "shop": "Penny",
      "product": "Paprika červená kapie",
      "price": 44.9,
@@ -5620,6 +5880,19 @@
      "validFrom": "2026-12-04",
      "validTo": "2026-12-06",
      "validText": "pá 4. 12. – ne 6. 12.",
+     "future": true
+    },
+    {
+     "shop": "Albert",
+     "product": "Paprika červená bio Nature's Promise",
+     "price": 44.9,
+     "pack": "2 ks",
+     "perUnit": "22,45 Kč / 1 ks",
+     "discountPct": 25,
+     "club": false,
+     "validFrom": "2026-12-02",
+     "validTo": "2026-12-08",
+     "validText": "st 2. 12. – út 8. 12.",
      "future": true
     }
    ]
@@ -5716,6 +5989,19 @@
      "future": false
     },
     {
+     "shop": "Košík.cz",
+     "product": "Zelí hlávkové bílé",
+     "price": 24.38,
+     "pack": "1 ks",
+     "perUnit": "24,38 Kč / 1 ks",
+     "discountPct": 48,
+     "club": false,
+     "validFrom": null,
+     "validTo": null,
+     "validText": "zítra končí",
+     "future": false
+    },
+    {
      "shop": "Penny",
      "product": "Zelí hlávkové bílé",
      "price": 9.9,
@@ -5778,6 +6064,19 @@
      "price": 17.9,
      "pack": "290 g",
      "perUnit": "6,17 Kč / 100 g",
+     "discountPct": 21,
+     "club": false,
+     "validFrom": "2026-12-02",
+     "validTo": "2026-12-08",
+     "validText": "st 2. 12. – út 8. 12.",
+     "future": true
+    },
+    {
+     "shop": "Albert",
+     "product": "Žampiony Albert",
+     "price": 29.9,
+     "pack": "250 g",
+     "perUnit": "11,96 Kč / 100 g",
      "discountPct": 21,
      "club": false,
      "validFrom": "2026-12-02",
@@ -5879,6 +6178,19 @@
      "validFrom": "2026-12-02",
      "validTo": "2026-12-06",
      "validText": "st 2. 12. – ne 6. 12.",
+     "future": true
+    },
+    {
+     "shop": "Albert",
+     "product": "Salát ledový Albert",
+     "price": 24.9,
+     "pack": "1 ks",
+     "perUnit": "24,90 Kč / 1 ks",
+     "discountPct": 28,
+     "club": false,
+     "validFrom": "2026-12-02",
+     "validTo": "2026-12-08",
+     "validText": "st 2. 12. – út 8. 12.",
      "future": true
     }
    ]
@@ -5984,6 +6296,19 @@
      "pack": "400 g",
      "perUnit": "6,22 Kč / 100 g",
      "discountPct": 21,
+     "club": false,
+     "validFrom": "2026-12-02",
+     "validTo": "2026-12-08",
+     "validText": "st 2. 12. – út 8. 12.",
+     "future": true
+    },
+    {
+     "shop": "Albert",
+     "product": "Špenát listový mražený Nowaco",
+     "price": 37.9,
+     "pack": "400 g",
+     "perUnit": "9,47 Kč / 100 g",
+     "discountPct": 19,
      "club": false,
      "validFrom": "2026-12-02",
      "validTo": "2026-12-08",
@@ -6274,6 +6599,19 @@
      "future": false
     },
     {
+     "shop": "Košík.cz",
+     "product": "Hrášek Bonduelle",
+     "price": 59.9,
+     "pack": "636 g",
+     "perUnit": "9,42 Kč / 100 g",
+     "discountPct": 20,
+     "club": false,
+     "validFrom": null,
+     "validTo": null,
+     "validText": "aktuální",
+     "future": false
+    },
+    {
      "shop": "Penny",
      "product": "Hrášek Bonduelle",
      "price": 24.9,
@@ -6431,19 +6769,6 @@
    "query": "jablka",
    "offers": [
     {
-     "shop": "Košík.cz",
-     "product": "Jablka Gala Metro Chef",
-     "price": 3.73,
-     "pack": "1 ks",
-     "perUnit": "3,73 Kč / 1 ks",
-     "discountPct": 37,
-     "club": false,
-     "validFrom": null,
-     "validTo": null,
-     "validText": "aktuální",
-     "future": false
-    },
-    {
      "shop": "JIP",
      "product": "Jablka Golden",
      "price": 17.9,
@@ -6585,6 +6910,19 @@
      "validTo": null,
      "validText": "zítra končí",
      "future": false
+    },
+    {
+     "shop": "Hruška",
+     "product": "Jablka červená Gala",
+     "price": 32.9,
+     "pack": "2 kg",
+     "perUnit": "16,45 Kč / 1 kg",
+     "discountPct": null,
+     "club": false,
+     "validFrom": null,
+     "validTo": null,
+     "validText": "zítra končí",
+     "future": false
     }
    ]
   },
@@ -6709,6 +7047,19 @@
      "future": true
     },
     {
+     "shop": "Albert",
+     "product": "Banány",
+     "price": 19.9,
+     "pack": "1 kg",
+     "perUnit": "19,90 Kč / 1 kg",
+     "discountPct": 55,
+     "club": true,
+     "validFrom": "2026-12-02",
+     "validTo": "2026-12-08",
+     "validText": "st 2. 12. – út 8. 12.",
+     "future": true
+    },
+    {
      "shop": "Penny",
      "product": "Banány",
      "price": 21.9,
@@ -6719,6 +7070,19 @@
      "validFrom": "2026-12-04",
      "validTo": "2026-12-06",
      "validText": "pá 4. 12. – ne 6. 12.",
+     "future": true
+    },
+    {
+     "shop": "Albert",
+     "product": "Banány",
+     "price": 24.9,
+     "pack": "1 kg",
+     "perUnit": "24,90 Kč / 1 kg",
+     "discountPct": 44,
+     "club": false,
+     "validFrom": "2026-12-02",
+     "validTo": "2026-12-08",
+     "validText": "st 2. 12. – út 8. 12.",
      "future": true
     }
    ]
@@ -6911,6 +7275,19 @@
      "validFrom": "2026-12-03",
      "validTo": "2026-12-06",
      "validText": "čt 3. 12. – ne 6. 12.",
+     "future": true
+    },
+    {
+     "shop": "Albert",
+     "product": "Avokádo Albert Excellent",
+     "price": 49.9,
+     "pack": "2 ks",
+     "perUnit": "24,95 Kč / 1 ks",
+     "discountPct": 28,
+     "club": false,
+     "validFrom": "2026-12-02",
+     "validTo": "2026-12-24",
+     "validText": "st 2. 12. – čt 24. 12.",
      "future": true
     }
    ]
